@@ -267,7 +267,7 @@ Only user32.dll and shcore.dll are called directly, for the hotkey and
 for DPI awareness.
 
 
-Version
+Version 1.0
 ----------------------------------------------------------------------
 RectSnip, single-file implementation.
 One feature only: select a region, preview it at original size, put it
